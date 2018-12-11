@@ -5,4 +5,4 @@ Welcome to the jammming wiki!
 3. run npm install to install node.
 4. run npm start to start the app.
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/LY1Mpz0"><a href="//imgur.com/LY1Mpz0"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![jammming](https://imgur.com/Y2Wh2S2)
