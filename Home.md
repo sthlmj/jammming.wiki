@@ -5,4 +5,4 @@ Welcome to the jammming wiki!
 3. run npm install to install node.
 4. run npm start to start the app.
 
-![jammming](https://imgur.com/Y2Wh2S2)
+![jammming](https://imgur.com/a/LY1Mpz0)
